@@ -1,44 +1,45 @@
 ![edp_30pin](https://github.com/user-attachments/assets/78665c85-5a39-4847-9f96-0794541eab23)
 
-| #  | 30pin(2lane) | 40pin(w touch) | 40pin(4lane) |
-|----|--------------|----------------|--------------|
-|  1 | NC           | NC             | NC           |
-|  2 | HGND         | HGND           | HGND         |
-|  3 | EDP1_N       | EDP1_N         | EDP3_N       |
-|  4 | EDP1_P       | EDP1_P         | EDP3_P       |
-|  5 | HGND         | HGND           | HGND         |
-|  6 | EDP0_N       | EDP0_N         | EDP2_N       |
-|  7 | EDP0_P       | EDP0_P         | EDP2_P       |
-|  8 | HGND         | HGND           | HGND         |
-|  9 | AUX_P        | AUX_P          | EDP1_N       |
-| 10 | AUX_N        | AUX_N          | EDP1_P       |
-| 11 | HGND         | HGND           | HGND         |
-| 12 | LCD_VCC      | LCD_VCC        | EDP0_N       |
-| 13 | LCD_VCC      | LCD_VCC        | EDP0_P       |
-| 14 | Selftest/NC  | Selftest/NC    | HGND         |
-| 15 | LCD_GND      | LCD_GND        | AUX_P        |
-| 16 | LCD_GND      | LCD_GND        | AUX_N        |
-| 17 | HPD          | HPD            | HGND         |
-| 18 | BL_GND       | BL_GND         | LCD_VCC      |
-| 19 | BL_GND       | BL_GND         | LCD_VCC      |
-| 20 | BL_GND       | BL_GND         | LCD_VCC      |
-| 21 | BL_GND       | BL_GND         | LCD_VCC      |
-| 22 | BL_EN        | BL_EN          | Selftest/NC  |
-| 23 | BL_PWM       | BL_PWM         | LCD_GND      |
-| 24 | NC           | NC             | LCD_GND      |
-| 25 | NC           | NC             | LCD_GND      |
-| 26 | BL_PWR       | BL_PWR         | LCD_GND      |
-| 27 | BL_PWR       | BL_PWR         | HPD          |
-| 28 | BL_PWR       | BL_PWR         | BL_GND       |
-| 29 | BL_PWR       | BL_PWR         | BL_GND       |
-| 30 | NC           | NC             | BL_GND       |
-| 31 |              | TP_D-          | BL_GND       |
-| 32 |              | TP_D+          | BL_EN        |
-| 33 |              | GND            | BL_PWM       |
-| 34 |              | VSTP           | NC           |
-| 35 |              | VSTP           | NC           |
-| 36 |              | NC/TP_EN       | BL_PWR       |
-| 37 |              | TP_CLK         | BL_PWR       |
-| 38 |              | TP_DAT         | BL_PWR       |
-| 39 |              | TP_INT         | BL_PWR       |
-| 40 |              | TP_RST         | NC           |
+|    |      eDP     |                |              |        LVDS       |                    |                    |                        |                        |                      |                    |
+|----|:------------:|:--------------:|:------------:|:-----------------:|:------------------:|:------------------:|:----------------------:|:----------------------:|:--------------------:|:------------------:|
+| #  | 30pin(2lane) | 40pin(w touch) | 40pin(4lane) | FI-X30pin 1L 6bit | FI-X 30pin 2L 6bit | FI-X 30pin 2L 8bit | IPEX 40pin 1L LED 6bit | IPEX 40pin 2L LED 6bit | DF14 20pin 1L 6/8bit | FI-X 30pin 1L 8bit |
+|  1 | NC           | NC             | NC           | GND               | GND                | LVDS_O0-           | GND                    | GND                    | VCC                  | NC                 |
+|  2 | HGND         | HGND           | HGND         | VCC               | VCC                | LVDS_O0+           | VCC                    | VCC                    | VCC                  | NC                 |
+|  3 | EDP1_N       | EDP1_N         | EDP3_N       | VCC               | VCC                | LVDS_O1-           | VCC                    | VCC                    | GND                  | NC                 |
+|  4 | EDP1_P       | EDP1_P         | EDP3_P       | NC/VCC_EDID       | NC/VCC_EDID        | LVDS_O1+           | NC/VCC_EDID            | NC/VCC_EDID            | GND                  | GND                |
+|  5 | HGND         | HGND           | HGND         | NC/RESERVE        | NC/RESERVE         | LVDS_O2-           | NC/RESERVE             | NC/RESERVE             | LVDS_O0-             | LVDS_O0-           |
+|  6 | EDP0_N       | EDP0_N         | EDP2_N       | NC/SCA_EDID       | NC/SCA_EDID        | LVDS_O2+           | NC/SCA_EDID            | NC/SCA_EDID            | LVDS_O0+             | LVDS_O0+           |
+|  7 | EDP0_P       | EDP0_P         | EDP2_P       | NC/SCL_EDID       | NC/SCL_EDID        | GND                | NC/SCL_EDID            | NC/SCL_EDID            | GND                  | GND                |
+|  8 | HGND         | HGND           | HGND         | LVDS_O0-          | LVDS_O0-           | LVDS_OC-           | LVDS_O0-               | LVDS_O0-               | LVDS_O1-             | LVDS_O1-           |
+|  9 | AUX_P        | AUX_P          | EDP1_N       | LVDS_O0+          | LVDS_O0+           | LVDS_OC+           | LVDS_O0+               | LVDS_O0+               | LVDS_O1+             | LVDS_O1+           |
+| 10 | AUX_N        | AUX_N          | EDP1_P       | GND               | GND                | LVDS_O3-           | GND                    | GND                    | GND                  | GND                |
+| 11 | HGND         | HGND           | HGND         | LVDS_O1-          | LVDS_O1-           | LVDS_O3+           | LVDS_O1-               | LVDS_O1-               | LVDS_O2-             | LVDS_O2-           |
+| 12 | LCD_VCC      | LCD_VCC        | EDP0_N       | LVDS_O1+          | LVDS_O1+           | LVDS_E0-           | LVDS_O1+               | LVDS_O1+               | LVDS_O2+             | LVDS_O2+           |
+| 13 | LCD_VCC      | LCD_VCC        | EDP0_P       | GND               | GND                | LVDS_E0+           | GND                    | GND                    | GND                  | GND                |
+| 14 | Selftest/NC  | Selftest/NC    | HGND         | LVDS_O2-          | LVDS_O2-           | GND                | LVDS_O2-               | LVDS_O2-               | LVDS_OC-             | LVDS_OC-           |
+| 15 | LCD_GND      | LCD_GND        | AUX_P        | LVDS_O2+          | LVDS_O2+           | LVDS_E1-           | LVDS_O2+               | LVDS_O2+               | LVDS_OC+             | LVDS_OC+           |
+| 16 | LCD_GND      | LCD_GND        | AUX_N        | GND               | GND                | LVDS_E1+           | GND                    | GND                    | GND                  | GND                |
+| 17 | HPD          | HPD            | HGND         | LVDS_OC-          | LVDS_OC-           | GND                | LVDS_OC-               | LVDS_OC-               | LVDS_O3-             | LVDS_O3-           |
+| 18 | BL_GND       | BL_GND         | LCD_VCC      | LVDS_OC+          | LVDS_OC+           | LVDS_E2-           | LVDS_OC+               | LVDS_OC+               | LVDS_O3+             | LVDS_O3+           |
+| 19 | BL_GND       | BL_GND         | LCD_VCC      | GND               | GND                | LVDS_E2+           | GND                    | GND                    | NC/GND               | GND                |
+| 20 | BL_GND       | BL_GND         | LCD_VCC      | NC                | LVDS_E0-           | LVDS_EC-           | NC                     | LVDS_E0-               | NC                   | NC                 |
+| 21 | BL_GND       | BL_GND         | LCD_VCC      | NC                | LVDS_E0+           | LVDS_EC+           | NC                     | LVDS_E0+               |                      | NC                 |
+| 22 | BL_EN        | BL_EN          | Selftest/NC  | NC/GND            | GND                | LVDS_E3-           | NC/GND                 | GND                    |                      | NC                 |
+| 23 | BL_PWM       | BL_PWM         | LCD_GND      | NC                | LVDS_E1-           | LVDS_E3+           | NC                     | LVDS_E1-               |                      | GND                |
+| 24 | NC           | NC             | LCD_GND      | NC                | LVDS_E1+           | GND                | NC                     | LVDS_E1+               |                      | GND                |
+| 25 | NC           | NC             | LCD_GND      | NC/GND            | GND                | NC                 | NC/GND                 | GND                    |                      | GND                |
+| 26 | BL_PWR       | BL_PWR         | LCD_GND      | NC                | LVDS_E2-           | NC                 | NC                     | LVDS_E2-               |                      | VCC                |
+| 27 | BL_PWR       | BL_PWR         | HPD          | NC                | LVDS_E2+           | NC                 | NC                     | LVDS_E2+               |                      | VCC                |
+| 28 | BL_PWR       | BL_PWR         | BL_GND       | NC/GND            | GND                | VCC                | NC/GND                 | GND                    |                      | VCC                |
+| 29 | BL_PWR       | BL_PWR         | BL_GND       | NC                | LVDS_EC-           | VCC                | NC                     | LVDS_EC-               |                      | VCC                |
+| 30 | NC           | NC             | BL_GND       | NC                | LVDS_EC+           | VCC                | NC                     | LVDS_EC+               |                      | VCC                |
+| 31 |              | TP_D-          | BL_GND       |                   |                    |                    | LED_GND                | LED_GND                |                      |                    |
+| 32 |              | TP_D+          | BL_EN        |                   |                    |                    | LED_GND                | LED_GND                |                      |                    |
+| 33 |              | GND            | BL_PWM       |                   |                    |                    | LED_GND                | LED_GND                |                      |                    |
+| 34 |              | VSTP           | NC           |                   |                    |                    | NC                     | NC                     |                      |                    |
+| 35 |              | VSTP           | NC           |                   |                    |                    | BL_PWM                 | BL_PWM                 |                      |                    |
+| 36 |              | NC/TP_EN       | BL_PWR       |                   |                    |                    | BL_EN                  | BL_EN                  |                      |                    |
+| 37 |              | TP_CLK         | BL_PWR       |                   |                    |                    | NC                     | NC                     |                      |                    |
+| 38 |              | TP_DAT         | BL_PWR       |                   |                    |                    | LED_VCC                | LED_VCC                |                      |                    |
+| 39 |              | TP_INT         | BL_PWR       |                   |                    |                    | LED_VCC                | LED_VCC                |                      |                    |
+| 40 |              | TP_RST         | NC           |                   |                    |                    | LED_VCC                | LED_VCC                |                      |                    |
