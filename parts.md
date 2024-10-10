@@ -17,3 +17,13 @@
 |           |                  |             |            | cpu only | sbc      |
 |           |                  |             | LVDS       |    11511 |    16650 |
 |           |                  |             | eDP        |    20937 |    26076 |
+
+
+# friendly elec SOM-RK3399
+| 型番          | 品名              | 仕様 | 詳細                                                                                                             | 備考                                                                                                                                                                    |   |
+|---------------|-------------------|------|------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---|
+| SOM-RK3399    | DEV Board         |      | https://wiki.friendlyelec.com/wiki/images/9/96/SOM-RK3399_1904_Schematic.pdf                                     | https://www.friendlyelec.com/index.php?route=product/product&product_id=257                                                                                             |   |
+| HD702E        | LCD               | eDP  | https://www.es.co.th/Schemetic/PDF/HD702.PDF                                                                     | https://www.friendlyelec.com/index.php?route=product/product&product_id=230                                                                                             |   |
+| PS8640        | DSI-eDP converter |      | -                                                                                                                | JAPAN BRANCH OFFICE  Parade Technologies, Ltd. 3F, #300, River Stone Dai-3 Building, 2-11-8, Mizonokuchi, Takatsu-ku Kawasaki-shi 213-0001, Japan  Tel: +81-44-712-0507 |   |
+| SN65DSI86ZXHR | DSI-eDP converter |      | https://www.ti.com/lit/ds/symlink/sn65dsi86.pdf?ts=1728453740943&ref_url=https%253A%252F%252Fwww.google.com%252F |                                                                                                                                                                         |   |
+| IT6151FN      | DSI-eDP converter |      | https://bbs.elecfans.com/jishu_2311663_1_1.html                                                                  | TIのより600円くらい安い                                                                                                                                                 |   |
