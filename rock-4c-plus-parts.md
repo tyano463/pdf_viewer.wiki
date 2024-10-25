@@ -1,6 +1,6 @@
 | part no | name | 要否  | bland | price  | 備考 |
 |-|-|-|-|-|-|
-| RK3399-T | CPU | o | [rockchip](https://www.rockchip.fr/Rockchip%20RK3399%20TRM%20V1.3%20Part1.pdf) [(2)](https://www.rockchip.fr/Rockchip%20RK3399%20TRM%20V1.3%20Part2.pdf) |  | |
+| RK3399-T | CPU | o | [瑞芯微电子](https://www.rockchip.fr/Rockchip%20RK3399%20TRM%20V1.3%20Part1.pdf) [(2)](https://www.rockchip.fr/Rockchip%20RK3399%20TRM%20V1.3%20Part2.pdf) |  | |
 | - | 24MHz SMD Xtal | o | - |  | |
 | PT5108E23E-18 | regulator | o | [powtech](http://www.sunnyqi.com/upLoad/product/month_1306/PT5108.pdf) | 700 | 3V3 -> 1V8 |
 | UM3204H | level shefter | ? | [union semiconductor](http://www.union-ic.com/Upload/Datasheet/Datasheet_UM3204_Rev15.pdf) |  | GPIOのレベル変換なので要らない？<br>2箇所で使用されている |
@@ -16,5 +16,7 @@
 | 2SK3018 | Power MOSFET | | | |  |
 | AO3416 | Power MOSFET | | | | |
 | RT9293B/TCS5527/MP3302 | LED Driver |  | [RICHTEK](https://www.richtek.com/assets/product_file/RT9293/DS9293-04.pdf) |  | |
-| RK809-3 | |  |  |  |  |
- 
+| RK809-3 | PMIC | o | [瑞芯微电子](https://rockchip.fr/RK809%20datasheet%20V1.01.pdf) |  |  |
+| BL24C016A-RRRC | EEPROM | | [上海贝岭](https://www.belling.com.cn/media/file_object/bel_product_en/BL24C16A/datasheet/BL24C02A04A08A16A_V1.95_en.pdf) | |これがBL1だと製造は難しい |
+| RTL8211F-CG | イーサネット |  ||||
+| RK620-1 | eDP -> HDMI |  | ||||
