@@ -19,4 +19,5 @@
 | RK809-3 | PMIC | o | [瑞芯微电子](https://rockchip.fr/RK809%20datasheet%20V1.01.pdf) |  |  |
 | BL24C016A-RRRC | EEPROM | | [上海贝岭](https://www.belling.com.cn/media/file_object/bel_product_en/BL24C16A/datasheet/BL24C02A04A08A16A_V1.95_en.pdf) | |これがBL1だと製造は難しい |
 | RTL8211F-CG | イーサネット |  ||||
+| CRY4_3R20X2R50X0R80 | 25MHz |  | ||イーサIC用|
 | RK620-1 | eDP -> HDMI |  | ||||
