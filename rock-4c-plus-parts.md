@@ -10,7 +10,7 @@
 | SWPA3012S4R7MT/1A | 4.7uH Power Inductor | ↑| [顺络电子](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5341/SWPA_Series_DS.pdf) | | Wifiチップ用 |
 |TF-CKT01-009D | TFカードスロット | o |  | | 代替品でもSDカードスロットでも問題なし |
 | M.2 NGFF MKEY SOCKET | SSDコネクタ | - |  | | 不要 |
-| ET3521 | regulator | o |  |  | 5V0 -> 3V3 |
+| ETA3521 | regulator | o |  |  | 5V0 -> 3V3 |
 | ESD5451N | ツェナーダイオード | | | | 音用なのでとりあえず不要 | 
 | PJ322 | オーディオジャック | | | | 音用なのでとりあえず不要 |
 | 2SK3018 | Power MOSFET | | | |  |
