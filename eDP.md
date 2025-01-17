@@ -43,3 +43,7 @@
 | 38 |       |              | TP_DAT         | BL_PWR       |                   |                    |                    | LED_VCC                | LED_VCC                |                      |                    |
 | 39 |       |              | TP_INT         | BL_PWR       |                   |                    |                    | LED_VCC                | LED_VCC                |                      |                    |
 | 40 |       |              | TP_RST         | NC           |                   |                    |                    | LED_VCC                | LED_VCC                |                      |                    |
+
+
+20pinは産業用標準というのがあるらしい
+[Liontronのページ](http://www.liontron.cn/d/file/Products/03/2022-10-09/68c36c25cf48d4528770e11b1af5ef2e.pdf)
