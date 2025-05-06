@@ -51,3 +51,8 @@
 上のコピー  
 [px-3399_mainboard.pdf](https://github.com/user-attachments/files/18447744/px-3399_mainboard.pdf)
 
+20pin -> 30pin  
+https://flogbook.wordpress.com/2018/09/30/passive-displayport-to-edp-adapter/
+
+![dp_to_edp](https://github.com/user-attachments/assets/9ceeaf5d-2a66-49b7-8767-650f596dc15f)
+
